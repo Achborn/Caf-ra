@@ -15,32 +15,9 @@
         left: 2rem;
     }
 
-    .text-container h3 {
-        font-size: 1.7rem;
-    }
-    .text-container h1 {
-        font-size: 3.5rem;
-    }
-
-    .text-container p {
-        font-size: 1.7rem;
-    }
-
-    .text-container a {
-        font-size: 1.4rem;
-    }
-
     .button {
         padding: 1rem 3rem;
         border-radius: 5px;
-    }
-
-    .menu-heading h4 {
-        font-size: 2rem;
-    }
-
-    .menu-heading h1 {
-        font-size: 3rem;
     }
 
     .menu-heading {
@@ -58,10 +35,6 @@
 
     .cards p {
         font-size: 1.3rem;
-    }
-
-    .prices {
-        padding: 0 3rem;
     }
 
     .prices span {
@@ -89,9 +62,6 @@
 }
 
 @media (min-width: 1000px){
-    .navbar img {
-        width: 150px;
-    }
 
     .links-container {
         width: 30%;
@@ -100,69 +70,16 @@
         font-size: 1.1rem;
     }
 
-    .cards-container {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 0.5rem;
-    }
-
-    .text-container {
-        top: 4rem;
-        gap: 3rem;
-        left: 2rem;
-    }
-
-    .text-container h3 {
-        font-size: 1.7rem;
-    }
-    .text-container h1 {
-        font-size: 3.5rem;
-    }
-
-    .text-container p {
-        font-size: 1.7rem;
-    }
-
-    .text-container a {
-        font-size: 1.4rem;
-    }
-
-    .button {
-        padding: 1rem 3rem;
-        border-radius: 5px;
-    }
-
-    .menu-heading h4 {
-        font-size: 2rem;
-    }
-
-    .menu-heading h1 {
-        font-size: 3.2rem;
-    }
-
     .menu-heading {
         gap: 3rem;
     }
 
-    .cards-container {
-        padding: 2rem;
-    }
-
     .cards {
         width: 80%;
-        flex-direction: column;
-        gap: 0.9rem;
-    }
-
-    .cards h2 {
-        font-size: 1.3rem;
     }
 
     .cards p {
         font-size: 1rem;
-    }
-
-    .prices {
-        padding: 0;
     }
 
     .prices span {
@@ -171,16 +88,5 @@
 
     .arrow {
         width: 45px;
-    }
-
-    .footer-wrapper {
-        display: flex;
-        align-items: center;
-    }
-
-    .footer-links {
-        width: 25%;
-        flex-direction: column;
-        gap: 1rem;
     }
 }
