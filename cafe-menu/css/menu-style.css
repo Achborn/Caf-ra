@@ -126,14 +126,14 @@ li {
     color: var(--primary-text);
 }
 
-.filtering input {
+.filter {
     width: 40%;
     height: 5vh;
     border: none;
     background-color: #FFFDF8;
     border: solid 1px #805125;
     padding-left: 10px;
-    font-size: clamp(1rem, 2vw, 1.5rem);
+    font-size: clamp(1rem, 1.7vw, 1.5rem);
 }
 
 #search-btn {
